@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="title desc">
+  <title id="title">Joke (@noble0305) — AI Agent Engineering &amp; Developer Tooling</title>
+  <desc id="desc">Light theme technical editorial banner for noble0305 featuring a minimal agent workspace topology graphic.</desc>
+  <defs>
+    <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="60%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+    <radialGradient id="glow-light-1" cx="78%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.12"/>
+      <stop offset="55%" stop-color="#0969da" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-light-2" cx="92%" cy="85%" r="36%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent-line-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0969da"/>
+      <stop offset="60%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#4f46e5"/>
+    </linearGradient>
+    <pattern id="grid-light" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#cbd5e1" fill-opacity="0.65"/>
+    </pattern>
+    <clipPath id="frame-clip-light">
+      <rect x="0.5" y="0.5" width="1199" height="299" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame-clip-light)">
+    <!-- Base canvas -->
+    <rect width="1200" height="300" fill="url(#bg-light)"/>
+    <rect width="1200" height="300" fill="url(#grid-light)"/>
+    <rect width="1200" height="300" fill="url(#glow-light-1)"/>
+    <rect width="1200" height="300" fill="url(#glow-light-2)"/>
+
+    <!-- Top subtle energy bar -->
+    <rect x="0" y="0" width="1200" height="2.5" fill="url(#accent-line-light)" fill-opacity="0.9"/>
+
+    <!-- Left typography block -->
+    <g transform="translate(56, 48)">
+      <!-- Status pill -->
+      <rect x="0" y="0" width="344" height="28" rx="14" fill="#ffffff" stroke="#d1d9e0" stroke-width="1"/>
+      <circle cx="16" cy="14" r="4" fill="#0969da"/>
+      <text x="30" y="18" fill="#59636e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" letter-spacing="0.06em">BUILDING AGENT HARNESSES &amp; DEV TOOLING</text>
+
+      <!-- Main heading -->
+      <text x="0" y="92" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-0.03em">Joke</text>
+      <text x="116" y="92" fill="#656d76" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="22" font-weight="500">@noble0305</text>
+
+      <!-- Subtitle -->
+      <text x="0" y="132" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="500">8y Java Backend → AI Agent Engineering</text>
+      <text x="0" y="160" fill="#59636e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5">Minimal, runnable systems · Context engines · Low-friction workspaces</text>
+
+      <!-- Bottom key repo tags -->
+      <g transform="translate(0, 184)">
+        <rect x="0" y="0" width="166" height="28" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1"/>
+        <text x="12" y="18" fill="#0969da" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500">▸ herdr-spaces-tree</text>
+
+        <rect x="178" y="0" width="114" height="28" rx="6" fill="#f0f9ff" stroke="#7dd3fc" stroke-width="1"/>
+        <text x="190" y="18" fill="#0369a1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500">▸ design-kit</text>
+
+        <rect x="304" y="0" width="144" height="28" rx="6" fill="#ffffff" stroke="#d1d9e0" stroke-width="1"/>
+        <text x="316" y="18" fill="#59636e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">▸ mini-agent-lab</text>
+      </g>
+    </g>
+
+    <!-- Right minimal Space -> Agent topology diagram -->
+    <g transform="translate(720, 42)">
+      <!-- Connecting paths -->
+      <path d="M 118 56 C 170 56, 170 38, 224 38" fill="none" stroke="#0284c7" stroke-opacity="0.55" stroke-width="1.5"/>
+      <path d="M 118 56 C 170 56, 170 110, 224 110" fill="none" stroke="#0969da" stroke-opacity="0.55" stroke-width="1.5"/>
+      <path d="M 118 56 C 170 56, 170 182, 224 182" fill="none" stroke="#4f46e5" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+      <!-- Root node: Space -->
+      <rect x="0" y="24" width="118" height="64" rx="10" fill="#ffffff" stroke="#0969da" stroke-opacity="0.45" stroke-width="1.2"/>
+      <circle cx="18" cy="46" r="4" fill="#0969da"/>
+      <text x="30" y="50" fill="#1f2328" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">SPACE</text>
+      <text x="16" y="70" fill="#59636e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">noble0305</text>
+
+      <!-- Node 1: herdr-spaces-tree -->
+      <rect x="224" y="10" width="204" height="54" rx="10" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.1"/>
+      <rect x="224" y="10" width="4" height="54" rx="2" fill="#0284c7"/>
+      <text x="242" y="33" fill="#1f2328" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">herdr-spaces-tree</text>
+      <text x="242" y="51" fill="#59636e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11">Tree · Handoff v2 · Quota Bar</text>
+
+      <!-- Node 2: design-kit -->
+      <rect x="224" y="82" width="204" height="54" rx="10" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.1"/>
+      <rect x="224" y="82" width="4" height="54" rx="2" fill="#0969da"/>
+      <text x="242" y="105" fill="#1f2328" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">/design-kit</text>
+      <text x="242" y="123" fill="#59636e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11">Isolated DESIGN.md &amp; A11y Kit</text>
+
+      <!-- Node 3: mini-agent-lab + codar -->
+      <rect x="224" y="154" width="204" height="54" rx="10" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.1"/>
+      <rect x="224" y="154" width="4" height="54" rx="2" fill="#4f46e5"/>
+      <text x="242" y="177" fill="#1f2328" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">mini-agent-lab · codar</text>
+      <text x="242" y="195" fill="#59636e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11">ReAct · Evals · Context Radar</text>
+    </g>
+  </g>
+
+  <!-- Outer subtle frame border -->
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="14" fill="none" stroke="#d1d9e0" stroke-width="1"/>
+</svg>
